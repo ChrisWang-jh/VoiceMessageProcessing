@@ -23,7 +23,7 @@ os.environ["TRANSFORMERS_OFFLINE"] = "1"
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
-from generate_scene import Scene, SYSTEM_PROMPT
+from src.synthesis.generate_scene import Scene, SYSTEM_PROMPT
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 

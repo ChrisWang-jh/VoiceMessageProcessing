@@ -14,9 +14,9 @@ from typing import List, Dict
 
 import torch
 
-from generate_scene import load_scene_model, generate_scene
-from synthesize import load_tts_model, synthesize
-from ablation_study import run_ablation_experiment
+from src.synthesis.generate_scene import load_scene_model, generate_scene
+from src.synthesis.synthesize import load_tts_model, synthesize
+from src.ablation.ablation_study import run_ablation_experiment
 
 
 # 英文情感标签 → 中文，用于 prompt 与基线指令。

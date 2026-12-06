@@ -12,7 +12,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from prosody_metrics import compute_prosody_metrics
+from src.audio.prosody_metrics import compute_prosody_metrics
 
 
 # 设置中文字体（适配不同系统）

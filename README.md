@@ -40,13 +40,34 @@ uv run --locked modelscope download \
 
 模型来源：[语言模型](https://www.modelscope.cn/models/Qwen/Qwen3-4B-Instruct-2507)、[TTS 模型](https://www.modelscope.cn/models/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)。脚本从项目的 `models/` 加载权重，TTS 目录中的 `speech_tokenizer/` 也必须保留。
 
-## 3. 一条命令生成语音
+## 3. 项目结构
+
+```
+VoiceMessageProcessing/
+├── src/                         # 源代码
+│   ├── ablation/                # 消融实验模块
+│   ├── audio/                   # 音频分析模块
+│   ├── synthesis/               # 语音合成模块
+│   ├── visualization/           # 可视化与报告生成
+│   └── pipeline.py              # 主流程入口
+├── scripts/                     # 实用脚本
+│   ├── download_*.py            # 模型下载脚本
+│   ├── run_*.py                 # 实验运行脚本
+│   └── *.sh                     # Bash 自动化脚本
+├── tests/                       # 测试用例
+├── docs/                        # 文档
+├── models/                      # 模型权重
+├── outputs/                     # 生成结果
+└── [配置文件]                   # pyproject.toml 等
+```
+
+## 4. 一条命令生成语音
 
 先通过 `nvidia-smi` 确认空闲 GPU，将下面的 `0` 替换为对应编号：
 
 ```bash
-CUDA_VISIBLE_DEVICES=0 uv run --locked python pipeline.py \
-  '台词是“你回来了”，情感是欣喜，背景是久别重逢。' \
+CUDA_VISIBLE_DEVICES=0 uv run --locked python src/pipeline.py \
+  '台词是”你回来了”，情感是欣喜，背景是久别重逢。' \
   --speaker Uncle_Fu \
   --output outputs/happy.wav
 ```
@@ -66,14 +87,14 @@ CUDA_VISIBLE_DEVICES=0 uv run --locked python pipeline.py \
 
 总脚本顺序启动两个进程，第一步成功退出后才运行 TTS。同名输出会被覆盖。
 
-## 4. 分步运行
+## 5. 分步运行
 
 ```bash
-uv run --locked python generate_scene.py \
-  '台词是“你回来了”，情感是愤怒。' \
+uv run --locked python src/synthesis/generate_scene.py \
+  '台词是”你回来了”，情感是愤怒。' \
   --output outputs/angry.json
 
-uv run --locked python synthesize.py outputs/angry.json \
+uv run --locked python src/synthesis/synthesize.py outputs/angry.json \
   --speaker Serena \
   --output outputs/angry.wav
 ```
@@ -84,7 +105,7 @@ uv run --locked python synthesize.py outputs/angry.json \
 
 ---
 
-## 5. 消融实验：量化LLM扩写的增益 ⭐ 已完成
+## 6. 消融实验：量化LLM扩写的增益 ⭐ 已完成
 
 通过**三条件对比**（A: LLM全流程、B: 基线、C: 同文本对照），拆解「文本扩写」和「表演指令」各自的贡献。
 
@@ -107,21 +128,21 @@ uv run --locked python synthesize.py outputs/angry.json \
 
 **结论**：LLM 对韵律丰富度的提升主要来自「台词扩写」（文本变长），而非「表演指令细化」。
 
-### 5.2 快速复现
+### 6.2 快速复现
 
 **主实验**（3 台词 × 3 情感 = 9 对）：
 ```bash
-CUDA_VISIBLE_DEVICES=0 uv run --locked python run_ablation.py
+CUDA_VISIBLE_DEVICES=0 uv run --locked python src/ablation/run_ablation.py
 ```
 
 **同文本对照**（拆解文本和指令的贡献）：
 ```bash
-CUDA_VISIBLE_DEVICES=0 uv run --locked python run_text_control.py
+CUDA_VISIBLE_DEVICES=0 uv run --locked python scripts/run_text_control.py
 ```
 
 **重复实验**（3 次重复 × 9 样本 = 81 段音频，验证稳定性）：
 ```bash
-CUDA_VISIBLE_DEVICES=0 uv run --locked python run_repeats.py
+CUDA_VISIBLE_DEVICES=0 uv run --locked python scripts/run_repeats.py
 ```
 
 输出目录结构：
@@ -139,7 +160,7 @@ outputs/ablation_results/
 └── *.png                       # 可视化图表
 ```
 
-### 5.3 核心评估指标
+### 6.3 核心评估指标
 
 **韵律丰富度**（情感表达质量）：
 - **F0 范围（Hz）**：音高变化跨度 → 情感起伏
@@ -152,7 +173,7 @@ outputs/ablation_results/
 
 **统计检验**：配对 t 检验（p 值）+ Cohen's dz（效应量）+ 一致性统计（9 样本中有几个同向改进）
 
-### 5.4 假设核对
+### 6.4 假设核对
 
 | 假设 | 预期 | 实测（A vs B） | 结论 |
 |---|---|---|---|
@@ -167,16 +188,16 @@ outputs/ablation_results/
 
 ---
 
-## 6. 信号分析工具
+## 7. 信号分析工具
 
 提取MFCC、梅尔频谱等语音信号特征：
 
 ```bash
 # 分析单个音频文件
-uv run --locked python audio_analysis.py outputs/happy.wav
+uv run --locked python src/audio/audio_analysis.py outputs/happy.wav
 
 # 对比两个音频的韵律
-uv run --locked python prosody_metrics.py outputs/happy.wav
+uv run --locked python src/audio/prosody_metrics.py outputs/happy.wav
 ```
 
 输出：

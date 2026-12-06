@@ -20,8 +20,8 @@ from typing import Dict, List
 import numpy as np
 from scipy import stats
 
-from synthesize import load_tts_model, synthesize
-from prosody_metrics import compute_prosody_metrics
+from src.synthesis.synthesize import load_tts_model, synthesize
+from src.audio.prosody_metrics import compute_prosody_metrics
 from run_ablation import EMOTION_CN
 
 

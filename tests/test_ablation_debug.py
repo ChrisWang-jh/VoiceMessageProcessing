@@ -6,7 +6,7 @@ os.environ["TRANSFORMERS_OFFLINE"] = "1"
 from pathlib import Path
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
-from generate_scene import Scene, SYSTEM_PROMPT
+from src.synthesis.generate_scene import Scene, SYSTEM_PROMPT
 
 ROOT = Path(__file__).resolve().parent
 model_path = ROOT / "models" / "Qwen2.5-3B-Instruct"

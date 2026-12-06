@@ -14,8 +14,8 @@ import matplotlib
 matplotlib.use('Agg')
 from scipy import stats
 
-from prosody_metrics import compute_prosody_metrics, plot_prosody_comparison
-from audio_analysis import analyze_audio
+from src.audio.prosody_metrics import compute_prosody_metrics, plot_prosody_comparison
+from src.audio.audio_analysis import analyze_audio
 
 # 深色主题
 DARK_BG = '#0A0D12'
