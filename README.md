@@ -80,4 +80,111 @@ uv run --locked python synthesize.py outputs/angry.json \
 
 `generate_scene.py` 顶部的 `SYSTEM_PROMPT` 控制扩写规则。JSON 固定包含 `original_line`、`emotion`、`scene`、`text`、`instruct`；TTS 分别读取 `text` 作为朗读内容、`instruct` 作为表演指令。第一步报错时应先解决错误，再运行 TTS。
 
-依赖由 `pyproject.toml` 和 `uv.lock` 管理。模型、虚拟环境和生成结果已通过 `.gitignore` 排除。当前已验证完整生成链路，情感效果尚未系统评估；TTS 未固定随机种子，重复运行的音频可能不同。
+依赖由 `pyproject.toml` 和 `uv.lock` 管理。模型、虚拟环境和生成结果已通过 `.gitignore` 排除。
+
+---
+
+## 5. 消融实验：量化LLM扩写的增益 ⭐ 已完成
+
+通过**三条件对比**（A: LLM全流程、B: 基线、C: 同文本对照），拆解「文本扩写」和「表演指令」各自的贡献。
+
+### 5.1 实验结果概览
+
+**完整报告**：📄 [`docs/ABLATION_RESULTS.md`](docs/ABLATION_RESULTS.md)（含假设核对、统计检验、局限讨论、复现命令）
+
+**可视化图表**（所有图表位于 `outputs/ablation_results/`）：
+- 📊 [`comparison_means.png`](outputs/ablation_results/comparison_means.png) — 三条件在五个指标上的均值对比（带标准误）
+- 📈 [`comparison_effect_sizes.png`](outputs/ablation_results/comparison_effect_sizes.png) — 三组配对检验的 Cohen's dz 效应量
+- 📉 [`comparison_f0_trajectory.png`](outputs/ablation_results/comparison_f0_trajectory.png) — 逐样本 F0 范围轨迹（9 样本 × 3 条件）
+- 📊 [`aggregate_improvements.png`](outputs/ablation_results/aggregate_improvements.png) — A vs B 的总体改进柱状图
+
+**核心发现**：
+- ✅ **A vs B（主实验）**：F0 范围 +47.5%（p=0.0093，Cohen's dz=1.13）、F0 标准差 +48.1%（p=0.043）、停顿 +2.2（p=0.0003）
+- ⚠️ **能量范围仅 +7.7%（p=0.57，不显著）** — 推翻了原假设 H2 的 20–40% 预期
+- 🔍 **拆解关键**：
+  - **C vs B**：F0 范围 +53.7 Hz（p=0.0021）— 光是文本扩写就产生了全部 F0 提升
+  - **A vs C**：F0 范围 −5.7 Hz（p=0.64）— **详细表演指令相对文本扩写没有可测量增益**
+
+**结论**：LLM 对韵律丰富度的提升主要来自「台词扩写」（文本变长），而非「表演指令细化」。
+
+### 5.2 快速复现
+
+**主实验**（3 台词 × 3 情感 = 9 对）：
+```bash
+CUDA_VISIBLE_DEVICES=0 uv run --locked python run_ablation.py
+```
+
+**同文本对照**（拆解文本和指令的贡献）：
+```bash
+CUDA_VISIBLE_DEVICES=0 uv run --locked python run_text_control.py
+```
+
+**重复实验**（3 次重复 × 9 样本 = 81 段音频，验证稳定性）：
+```bash
+CUDA_VISIBLE_DEVICES=0 uv run --locked python run_repeats.py
+```
+
+输出目录结构：
+```
+outputs/ablation_results/
+├── ablation_data/              # 主实验音频（18 段）
+├── text_control_data/          # 同文本对照音频（9 段）
+├── repeat_data/                # 重复实验音频（81 段）
+├── case_*/                     # 每个样本的详细分析
+│   ├── ablation_report.json
+│   └── prosody_comparison.png
+├── ablation_summary.json       # 主实验汇总（A vs B）
+├── text_control_summary.json   # 同文本对照汇总（C vs B / A vs C）
+├── repeat_summary.json         # 重复实验汇总（含条件内标准差）
+└── *.png                       # 可视化图表
+```
+
+### 5.3 核心评估指标
+
+**韵律丰富度**（情感表达质量）：
+- **F0 范围（Hz）**：音高变化跨度 → 情感起伏
+- **F0 标准差（Hz）**：音高波动程度 → 韵律动态
+- **能量动态范围**：音量对比度 → 情感强度
+
+**节奏感**：
+- **语速（音节/秒）**：说话速度
+- **停顿数量**：韵律结构复杂度
+
+**统计检验**：配对 t 检验（p 值）+ Cohen's dz（效应量）+ 一致性统计（9 样本中有几个同向改进）
+
+### 5.4 假设核对
+
+| 假设 | 预期 | 实测（A vs B） | 结论 |
+|---|---|---|---|
+| **H1: F0 范围提升 30–50%** | ✅ | +47.5%（p=0.0093） | ✅ **支持**，但归因于文本扩写而非指令 |
+| **H2: 能量范围提升 20–40%** | ❌ | +7.7%（p=0.57） | ❌ **推翻** — TTS 模型对能量控制不敏感 |
+| **H3: 停顿数量增加** | ✅ | +2.2（p=0.0003） | ✅ **强支持** — 文本变长自然带来更多停顿 |
+
+**局限**：
+- 单说话人（Vivian）— 结论泛化性待多音色验证
+- 时长混淆 — A 版 3.6s vs B 版 1.2s，长音频天然有更大 F0 幅值
+- 能量范围用 `max-min`，对离群帧敏感；F0 标准差更稳健但也显著
+
+---
+
+## 6. 信号分析工具
+
+提取MFCC、梅尔频谱等语音信号特征：
+
+```bash
+# 分析单个音频文件
+uv run --locked python audio_analysis.py outputs/happy.wav
+
+# 对比两个音频的韵律
+uv run --locked python prosody_metrics.py outputs/happy.wav
+```
+
+输出：
+- 波形图（时域信号）
+- 梅尔频谱图（时频域表示）
+- MFCC热力图（13维系数）
+- F0轮廓、能量包络、语速统计
+
+---
+
+TTS 未固定随机种子，重复运行的音频可能不同。
