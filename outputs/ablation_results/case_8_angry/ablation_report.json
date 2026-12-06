@@ -1,0 +1,86 @@
+{
+  "prompt": "台词是'这件事我知道了'，情感是愤怒",
+  "llm_version": {
+    "audio_path": "outputs/ablation_data/sample_8_llm_angry.wav",
+    "metrics": {
+      "audio_path": "outputs/ablation_data/sample_8_llm_angry.wav",
+      "f0": {
+        "mean_hz": 284.7536670244946,
+        "std_hz": 58.30730180448017,
+        "range_hz": 207.90539705796405,
+        "voiced_rate": 0.43346007604562736
+      },
+      "energy": {
+        "mean": 0.08187618851661682,
+        "std": 0.06163215637207031,
+        "dynamic_range": 0.2236231565475464,
+        "mean_db": -18.318845748901367
+      },
+      "speech_rate": {
+        "syllables_per_second": 7.123161764705882,
+        "total_duration": 5.6,
+        "speaking_duration": 4.352,
+        "silence_ratio": 0.22285714285714275
+      },
+      "pauses": {
+        "count": 2,
+        "total_duration": 1.0666666666666664,
+        "avg_duration": 0.5333333333333332,
+        "positions": [
+          [
+            1.0453333333333332,
+            1.6
+          ],
+          [
+            3.4133333333333336,
+            3.925333333333333
+          ]
+        ]
+      }
+    }
+  },
+  "baseline_version": {
+    "audio_path": "outputs/ablation_data/sample_8_baseline_angry.wav",
+    "metrics": {
+      "audio_path": "outputs/ablation_data/sample_8_baseline_angry.wav",
+      "f0": {
+        "mean_hz": 312.7199534931247,
+        "std_hz": 33.15528794249416,
+        "range_hz": 136.32766848678557,
+        "voiced_rate": 0.578125
+      },
+      "energy": {
+        "mean": 0.07977001368999481,
+        "std": 0.053970493376255035,
+        "dynamic_range": 0.2087944746017456,
+        "mean_db": -13.024894714355469
+      },
+      "speech_rate": {
+        "syllables_per_second": 6.696428571428571,
+        "total_duration": 1.36,
+        "speaking_duration": 1.1946666666666668,
+        "silence_ratio": 0.12156862745098038
+      },
+      "pauses": {
+        "count": 0,
+        "total_duration": 0,
+        "avg_duration": 0.0,
+        "positions": []
+      }
+    }
+  },
+  "improvements": {
+    "f0_range": 52.504182636318454,
+    "f0_std": 75.86124164265512,
+    "energy_range": 7.102013093954675,
+    "speech_rate_diff": 0.4267331932773111,
+    "pause_count_diff": 2
+  },
+  "summary": {
+    "f0_range_improvement_pct": 52.504182636318454,
+    "f0_std_improvement_pct": 75.86124164265512,
+    "energy_range_improvement_pct": 7.102013093954675,
+    "speech_rate_change": 0.4267331932773111,
+    "pause_count_change": 2
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "index": 5,
+  "prompt": "台词是'我们明天再谈吧'，情感是愤怒",
+  "original_line": "我们明天再谈吧",
+  "emotion": "angry",
+  "speaker": "Vivian",
+  "llm_text": "我们明天再谈吧，你根本不在乎我到底在想什么！",
+  "llm_instruct": "语气尖锐、语速加快，重音落在'明天'和'在乎'上，停顿在'什么'后，表现出被忽视的愤怒和受伤",
+  "llm_original_line": "我们明天再谈吧",
+  "llm_scene": "在争吵后，对方冷淡地转身离开，留下我独自站在原地，心被狠狠刺伤",
+  "baseline_text": "我们明天再谈吧",
+  "baseline_instruct": "以愤怒的情感朗读",
+  "llm_audio": "outputs/ablation_data/sample_5_llm_angry.wav",
+  "baseline_audio": "outputs/ablation_data/sample_5_baseline_angry.wav"
+}

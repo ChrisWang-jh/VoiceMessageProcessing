@@ -1,0 +1,15 @@
+{
+  "index": 6,
+  "prompt": "台词是'我们明天再谈吧'，情感是难过",
+  "original_line": "我们明天再谈吧",
+  "emotion": "sad",
+  "speaker": "Vivian",
+  "llm_text": "雨下得越来越大，我们明天再谈吧，真的就这样分开了吗？",
+  "llm_instruct": "语气低沉缓慢，带着压抑的哽咽，语速放慢，重音落在'再谈吧'和'分开了吗'上，结尾微微停顿，仿佛在吞咽泪水",
+  "llm_original_line": "我们明天再谈吧",
+  "llm_scene": "雨夜中，两人站在分手的街角，彼此沉默，空气沉重而潮湿",
+  "baseline_text": "我们明天再谈吧",
+  "baseline_instruct": "以难过的情感朗读",
+  "llm_audio": "outputs/ablation_data/sample_6_llm_sad.wav",
+  "baseline_audio": "outputs/ablation_data/sample_6_baseline_sad.wav"
+}

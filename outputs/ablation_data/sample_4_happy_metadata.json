@@ -1,0 +1,15 @@
+{
+  "index": 4,
+  "prompt": "台词是'我们明天再谈吧'，情感是欣喜",
+  "original_line": "我们明天再谈吧",
+  "emotion": "happy",
+  "speaker": "Vivian",
+  "llm_text": "我们明天再谈吧，真的好期待呢，明天一定有惊喜！",
+  "llm_instruct": "语气轻快温暖，语速稍慢带笑意，重音在'期待'和'惊喜'上，结尾微微上扬，充满希望感",
+  "llm_original_line": "我们明天再谈吧",
+  "llm_scene": "夕阳下，两人在公园长椅上相视而笑，空气中弥漫着轻松愉快的期待",
+  "baseline_text": "我们明天再谈吧",
+  "baseline_instruct": "以欣喜的情感朗读",
+  "llm_audio": "outputs/ablation_data/sample_4_llm_happy.wav",
+  "baseline_audio": "outputs/ablation_data/sample_4_baseline_happy.wav"
+}

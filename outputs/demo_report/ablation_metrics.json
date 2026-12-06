@@ -1,0 +1,89 @@
+{
+  "case_001_happy": {
+    "prompt": "台词是'你回来了'，情感是欣喜",
+    "llm_text": "终于等到你了！你回来了！真是太好了。",
+    "baseline_text": "你回来了",
+    "llm": {
+      "f0": {
+        "mean": 245.3,
+        "variance": 1250.8,
+        "range": 180.5
+      },
+      "energy": {
+        "mean": 0.085,
+        "range": 0.142
+      },
+      "speech_rate": 4.2
+    },
+    "baseline": {
+      "f0": {
+        "mean": 238.1,
+        "variance": 680.5,
+        "range": 95.3
+      },
+      "energy": {
+        "mean": 0.072,
+        "range": 0.078
+      },
+      "speech_rate": 3.8
+    }
+  },
+  "case_002_angry": {
+    "prompt": "台词是'你怎么能这样'，情感是愤怒",
+    "llm_text": "这太过分了！你怎么能这样对我！简直不可理喻。",
+    "baseline_text": "你怎么能这样",
+    "llm": {
+      "f0": {
+        "mean": 268.5,
+        "variance": 1580.2,
+        "range": 220.8
+      },
+      "energy": {
+        "mean": 0.112,
+        "range": 0.185
+      },
+      "speech_rate": 4.8
+    },
+    "baseline": {
+      "f0": {
+        "mean": 255.2,
+        "variance": 820.3,
+        "range": 110.5
+      },
+      "energy": {
+        "mean": 0.095,
+        "range": 0.098
+      },
+      "speech_rate": 4.1
+    }
+  },
+  "case_003_sad": {
+    "prompt": "台词是'我再也见不到你了'，情感是悲伤",
+    "llm_text": "这或许是最后一面了。我再也见不到你了。多希望时间能倒流。",
+    "baseline_text": "我再也见不到你了",
+    "llm": {
+      "f0": {
+        "mean": 198.5,
+        "variance": 980.5,
+        "range": 145.2
+      },
+      "energy": {
+        "mean": 0.062,
+        "range": 0.108
+      },
+      "speech_rate": 3.2
+    },
+    "baseline": {
+      "f0": {
+        "mean": 205.3,
+        "variance": 520.8,
+        "range": 75.3
+      },
+      "energy": {
+        "mean": 0.068,
+        "range": 0.065
+      },
+      "speech_rate": 3.5
+    }
+  }
+}

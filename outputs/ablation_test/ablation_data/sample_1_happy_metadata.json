@@ -1,0 +1,15 @@
+{
+  "index": 1,
+  "prompt": "台词是'你回来了'，情感是欣喜",
+  "original_line": "你回来了",
+  "emotion": "happy",
+  "speaker": "Vivian",
+  "llm_text": "你回来了，我等了好久，终于等到你了！",
+  "llm_instruct": "语气轻快温暖，语速稍快，重音落在'回来'和'等了好久'，结尾微微上扬，带着笑意停顿",
+  "llm_original_line": "你回来了",
+  "llm_scene": "夕阳下，家门口的花园里，久别重逢的恋人相视而笑，空气中弥漫着温暖的期待",
+  "baseline_text": "你回来了",
+  "baseline_instruct": "以欣喜的情感朗读",
+  "llm_audio": "outputs/ablation_test/ablation_data/sample_1_llm_happy.wav",
+  "baseline_audio": "outputs/ablation_test/ablation_data/sample_1_baseline_happy.wav"
+}

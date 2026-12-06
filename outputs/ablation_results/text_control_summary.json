@@ -1,0 +1,415 @@
+{
+  "n_cases": 9,
+  "comparisons": {
+    "A_llm_vs_B_baseline": {
+      "f0_range": {
+        "n": 9,
+        "a_mean": 184.17411262210192,
+        "b_mean": 135.2626201987963,
+        "mean_diff": 48.911492423305646,
+        "t_statistic": 3.403485555143359,
+        "p_value": 0.009312358336027901,
+        "significant": true,
+        "cohens_dz": 1.1344951850477865
+      },
+      "f0_std": {
+        "n": 9,
+        "a_mean": 48.29579027471085,
+        "b_mean": 35.9621663169684,
+        "mean_diff": 12.333623957742454,
+        "t_statistic": 2.408526592602615,
+        "p_value": 0.04260604238893722,
+        "significant": true,
+        "cohens_dz": 0.802842197534205
+      },
+      "energy_range": {
+        "n": 9,
+        "a_mean": 0.2667997380097707,
+        "b_mean": 0.25515993270609116,
+        "mean_diff": 0.011639805303679572,
+        "t_statistic": 0.5911642134892492,
+        "p_value": 0.5707316498642159,
+        "significant": false,
+        "cohens_dz": 0.19705473782974975
+      },
+      "speech_rate": {
+        "n": 9,
+        "a_mean": 6.989697939918547,
+        "b_mean": 6.4059951484396676,
+        "mean_diff": 0.5837027914788795,
+        "t_statistic": 0.6483005040694182,
+        "p_value": 0.5349515144429386,
+        "significant": false,
+        "cohens_dz": 0.2161001680231394
+      },
+      "pause_count": {
+        "n": 9,
+        "a_mean": 2.4444444444444446,
+        "b_mean": 0.2222222222222222,
+        "mean_diff": 2.2222222222222223,
+        "t_statistic": 6.099942813304187,
+        "p_value": 0.0002894892113446112,
+        "significant": true,
+        "cohens_dz": 2.033314271101396
+      }
+    },
+    "C_textonly_vs_B_baseline": {
+      "f0_range": {
+        "n": 9,
+        "a_mean": 212.7291347351123,
+        "b_mean": 135.2626201987963,
+        "mean_diff": 77.466514536316,
+        "t_statistic": 4.790356941842193,
+        "p_value": 0.001372355046111545,
+        "significant": true,
+        "cohens_dz": 1.5967856472807311
+      },
+      "f0_std": {
+        "n": 9,
+        "a_mean": 53.22838290024335,
+        "b_mean": 35.9621663169684,
+        "mean_diff": 17.266216583274954,
+        "t_statistic": 3.419067670894893,
+        "p_value": 0.009100460503896755,
+        "significant": true,
+        "cohens_dz": 1.1396892236316312
+      },
+      "energy_range": {
+        "n": 9,
+        "a_mean": 0.2500098529789183,
+        "b_mean": 0.25515993270609116,
+        "mean_diff": -0.0051500797271728516,
+        "t_statistic": -0.2578021180660659,
+        "p_value": 0.8030673622150735,
+        "significant": false,
+        "cohens_dz": -0.08593403935535529
+      },
+      "speech_rate": {
+        "n": 9,
+        "a_mean": 6.5907671078484595,
+        "b_mean": 6.4059951484396676,
+        "mean_diff": 0.1847719594087914,
+        "t_statistic": 0.2930170212078351,
+        "p_value": 0.7769658972772613,
+        "significant": false,
+        "cohens_dz": 0.09767234040261172
+      },
+      "pause_count": {
+        "n": 9,
+        "a_mean": 2.0,
+        "b_mean": 0.2222222222222222,
+        "mean_diff": 1.7777777777777777,
+        "t_statistic": 12.09486313629527,
+        "p_value": 2.018959095297776e-06,
+        "significant": true,
+        "cohens_dz": 4.031621045431757
+      }
+    },
+    "A_llm_vs_C_textonly": {
+      "f0_range": {
+        "n": 9,
+        "a_mean": 184.17411262210192,
+        "b_mean": 212.7291347351123,
+        "mean_diff": -28.555022113010345,
+        "t_statistic": -2.274565039158988,
+        "p_value": 0.052514927560414516,
+        "significant": false,
+        "cohens_dz": -0.7581883463863293
+      },
+      "f0_std": {
+        "n": 9,
+        "a_mean": 48.29579027471085,
+        "b_mean": 53.22838290024335,
+        "mean_diff": -4.932592625532497,
+        "t_statistic": -1.4596864255313406,
+        "p_value": 0.18249927696147558,
+        "significant": false,
+        "cohens_dz": -0.4865621418437802
+      },
+      "energy_range": {
+        "n": 9,
+        "a_mean": 0.2667997380097707,
+        "b_mean": 0.2500098529789183,
+        "mean_diff": 0.016789885030852422,
+        "t_statistic": 0.9412122093584115,
+        "p_value": 0.37414419758433987,
+        "significant": false,
+        "cohens_dz": 0.3137374031194705
+      },
+      "speech_rate": {
+        "n": 9,
+        "a_mean": 6.989697939918547,
+        "b_mean": 6.5907671078484595,
+        "mean_diff": 0.3989308320700881,
+        "t_statistic": 0.6894878192444556,
+        "p_value": 0.5100170763122726,
+        "significant": false,
+        "cohens_dz": 0.22982927308148524
+      },
+      "pause_count": {
+        "n": 9,
+        "a_mean": 2.4444444444444446,
+        "b_mean": 2.0,
+        "mean_diff": 0.4444444444444444,
+        "t_statistic": 1.5118578920369088,
+        "p_value": 0.16902020301916992,
+        "significant": false,
+        "cohens_dz": 0.5039526306789697
+      }
+    }
+  },
+  "per_case": [
+    {
+      "index": 1,
+      "emotion": "happy",
+      "prompt": "台词是'你回来了'，情感是欣喜",
+      "llm_text": "你回来了，我等了好久，终于等到你了！",
+      "textonly_audio": "outputs/ablation_data/sample_1_textonly_happy.wav",
+      "llm": {
+        "f0_range": 156.44122673656653,
+        "f0_std": 36.10723712616681,
+        "energy_range": 0.21170641481876373,
+        "speech_rate": 5.067567567567568,
+        "pause_count": 2
+      },
+      "textonly": {
+        "f0_range": 230.77026328663308,
+        "f0_std": 58.30030917399634,
+        "energy_range": 0.24472153186798096,
+        "speech_rate": 5.136986301369864,
+        "pause_count": 2
+      },
+      "baseline": {
+        "f0_range": 181.9467956304275,
+        "f0_std": 42.93400471380385,
+        "energy_range": 0.2723119258880615,
+        "speech_rate": 5.716463414634146,
+        "pause_count": 0
+      }
+    },
+    {
+      "index": 2,
+      "emotion": "angry",
+      "prompt": "台词是'你回来了'，情感是愤怒",
+      "llm_text": "你回来了？怎么又在这儿？我早就说过别来打扰我！",
+      "textonly_audio": "outputs/ablation_data/sample_2_textonly_angry.wav",
+      "llm": {
+        "f0_range": 189.94918597044824,
+        "f0_std": 51.34053331804322,
+        "energy_range": 0.31689587235450745,
+        "speech_rate": 8.254716981132075,
+        "pause_count": 2
+      },
+      "textonly": {
+        "f0_range": 181.62519799375002,
+        "f0_std": 46.37063799190231,
+        "energy_range": 0.34152159094810486,
+        "speech_rate": 5.991541353383458,
+        "pause_count": 2
+      },
+      "baseline": {
+        "f0_range": 140.78555445110615,
+        "f0_std": 47.11112146611038,
+        "energy_range": 0.31682369112968445,
+        "speech_rate": 9.114583333333334,
+        "pause_count": 1
+      }
+    },
+    {
+      "index": 3,
+      "emotion": "sad",
+      "prompt": "台词是'你回来了'，情感是难过",
+      "llm_text": "你回来了……我等了这么久，可你还是走了。",
+      "textonly_audio": "outputs/ablation_data/sample_3_textonly_sad.wav",
+      "llm": {
+        "f0_range": 192.18174746827225,
+        "f0_std": 55.014456892425066,
+        "energy_range": 0.2925514578819275,
+        "speech_rate": 9.527439024390244,
+        "pause_count": 3
+      },
+      "textonly": {
+        "f0_range": 216.65450759128123,
+        "f0_std": 54.63399016773391,
+        "energy_range": 0.26656538248062134,
+        "speech_rate": 6.184895833333333,
+        "pause_count": 2
+      },
+      "baseline": {
+        "f0_range": 73.23828595244379,
+        "f0_std": 23.412990857016077,
+        "energy_range": 0.1809496283531189,
+        "speech_rate": 4.166666666666667,
+        "pause_count": 0
+      }
+    },
+    {
+      "index": 4,
+      "emotion": "happy",
+      "prompt": "台词是'我们明天再谈吧'，情感是欣喜",
+      "llm_text": "我们明天再谈吧，真的好期待呢，明天一定有惊喜！",
+      "textonly_audio": "outputs/ablation_data/sample_4_textonly_happy.wav",
+      "llm": {
+        "f0_range": 209.1097807708095,
+        "f0_std": 49.582047104551,
+        "energy_range": 0.2845575213432312,
+        "speech_rate": 4.70796943231441,
+        "pause_count": 3
+      },
+      "textonly": {
+        "f0_range": 193.493283594851,
+        "f0_std": 41.43340566466218,
+        "energy_range": 0.2036493420600891,
+        "speech_rate": 6.09375,
+        "pause_count": 2
+      },
+      "baseline": {
+        "f0_range": 166.01906251904973,
+        "f0_std": 48.33348480693565,
+        "energy_range": 0.22646808624267578,
+        "speech_rate": 8.59375,
+        "pause_count": 0
+      }
+    },
+    {
+      "index": 5,
+      "emotion": "angry",
+      "prompt": "台词是'我们明天再谈吧'，情感是愤怒",
+      "llm_text": "我们明天再谈吧，你根本不在乎我到底在想什么！",
+      "textonly_audio": "outputs/ablation_data/sample_5_textonly_angry.wav",
+      "llm": {
+        "f0_range": 171.06427690343816,
+        "f0_std": 45.49653632396457,
+        "energy_range": 0.2836519479751587,
+        "speech_rate": 8.553832116788323,
+        "pause_count": 1
+      },
+      "textonly": {
+        "f0_range": 194.69427269296148,
+        "f0_std": 55.31745457647371,
+        "energy_range": 0.3306811451911926,
+        "speech_rate": 7.869525547445257,
+        "pause_count": 1
+      },
+      "baseline": {
+        "f0_range": 158.88714243656096,
+        "f0_std": 45.92224075958038,
+        "energy_range": 0.2710322141647339,
+        "speech_rate": 6.818181818181818,
+        "pause_count": 0
+      }
+    },
+    {
+      "index": 6,
+      "emotion": "sad",
+      "prompt": "台词是'我们明天再谈吧'，情感是难过",
+      "llm_text": "雨下得越来越大，我们明天再谈吧，真的就这样分开了吗？",
+      "textonly_audio": "outputs/ablation_data/sample_6_textonly_sad.wav",
+      "llm": {
+        "f0_range": 182.84494654671008,
+        "f0_std": 59.63941707181066,
+        "energy_range": 0.31428244709968567,
+        "speech_rate": 7.8125,
+        "pause_count": 4
+      },
+      "textonly": {
+        "f0_range": 266.9525984964539,
+        "f0_std": 64.41682081064955,
+        "energy_range": 0.210192009806633,
+        "speech_rate": 6.003694581280788,
+        "pause_count": 2
+      },
+      "baseline": {
+        "f0_range": 118.48564539933955,
+        "f0_std": 22.50263329051225,
+        "energy_range": 0.24942831695079803,
+        "speech_rate": 4.261363636363636,
+        "pause_count": 0
+      }
+    },
+    {
+      "index": 7,
+      "emotion": "happy",
+      "prompt": "台词是'这件事我知道了'，情感是欣喜",
+      "llm_text": "这件事我知道了，真的太惊喜了，我终于等到了这一天。",
+      "textonly_audio": "outputs/ablation_data/sample_7_textonly_happy.wav",
+      "llm": {
+        "f0_range": 183.2684081790916,
+        "f0_std": 38.86775683850939,
+        "energy_range": 0.23720981180667877,
+        "speech_rate": 6.103515625,
+        "pause_count": 3
+      },
+      "textonly": {
+        "f0_range": 223.47013200981567,
+        "f0_std": 52.49722935095997,
+        "energy_range": 0.25244012475013733,
+        "speech_rate": 7.070530726256982,
+        "pause_count": 2
+      },
+      "baseline": {
+        "f0_range": 96.49190291963254,
+        "f0_std": 30.448346037142134,
+        "energy_range": 0.2719743847846985,
+        "speech_rate": 6.8359375,
+        "pause_count": 0
+      }
+    },
+    {
+      "index": 8,
+      "emotion": "angry",
+      "prompt": "台词是'这件事我知道了'，情感是愤怒",
+      "llm_text": "这件事我知道了，你们根本不知道我有多愤怒！我早就看穿你们的把戏了！",
+      "textonly_audio": "outputs/ablation_data/sample_8_textonly_angry.wav",
+      "llm": {
+        "f0_range": 207.90539705796405,
+        "f0_std": 58.30730180448017,
+        "energy_range": 0.2236231565475464,
+        "speech_rate": 7.123161764705882,
+        "pause_count": 2
+      },
+      "textonly": {
+        "f0_range": 190.2474493589828,
+        "f0_std": 54.155608636811166,
+        "energy_range": 0.22054342925548553,
+        "speech_rate": 7.684426229508197,
+        "pause_count": 2
+      },
+      "baseline": {
+        "f0_range": 136.32766848678557,
+        "f0_std": 33.15528794249416,
+        "energy_range": 0.2087944746017456,
+        "speech_rate": 6.696428571428571,
+        "pause_count": 0
+      }
+    },
+    {
+      "index": 9,
+      "emotion": "sad",
+      "prompt": "台词是'这件事我知道了'，情感是难过",
+      "llm_text": "这件事我知道了，原来你早就离开了，我怎么一直没察觉。",
+      "textonly_audio": "outputs/ablation_data/sample_9_textonly_sad.wav",
+      "llm": {
+        "f0_range": 164.80204396561686,
+        "f0_std": 40.30682599244679,
+        "energy_range": 0.236719012260437,
+        "speech_rate": 5.756578947368421,
+        "pause_count": 2
+      },
+      "textonly": {
+        "f0_range": 216.65450759128123,
+        "f0_std": 51.929989729001015,
+        "energy_range": 0.17977412045001984,
+        "speech_rate": 7.281553398058253,
+        "pause_count": 3
+      },
+      "baseline": {
+        "f0_range": 145.1815239938207,
+        "f0_std": 29.8393869791207,
+        "energy_range": 0.2986566722393036,
+        "speech_rate": 5.450581395348837,
+        "pause_count": 1
+      }
+    }
+  ]
+}

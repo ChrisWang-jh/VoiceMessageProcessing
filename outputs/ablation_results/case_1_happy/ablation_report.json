@@ -1,0 +1,86 @@
+{
+  "prompt": "台词是'你回来了'，情感是欣喜",
+  "llm_version": {
+    "audio_path": "outputs/ablation_data/sample_1_llm_happy.wav",
+    "metrics": {
+      "audio_path": "outputs/ablation_data/sample_1_llm_happy.wav",
+      "f0": {
+        "mean_hz": 232.04324958521883,
+        "std_hz": 36.10723712616681,
+        "range_hz": 156.44122673656653,
+        "voiced_rate": 0.7653061224489796
+      },
+      "energy": {
+        "mean": 0.10250440239906311,
+        "std": 0.07365863770246506,
+        "dynamic_range": 0.21170641481876373,
+        "mean_db": -17.866397857666016
+      },
+      "speech_rate": {
+        "syllables_per_second": 5.067567567567568,
+        "total_duration": 4.16,
+        "speaking_duration": 3.157333333333333,
+        "silence_ratio": 0.24102564102564117
+      },
+      "pauses": {
+        "count": 2,
+        "total_duration": 0.8959999999999998,
+        "avg_duration": 0.4479999999999999,
+        "positions": [
+          [
+            0.896,
+            1.4506666666666668
+          ],
+          [
+            2.474666666666667,
+            2.816
+          ]
+        ]
+      }
+    }
+  },
+  "baseline_version": {
+    "audio_path": "outputs/ablation_data/sample_1_baseline_happy.wav",
+    "metrics": {
+      "audio_path": "outputs/ablation_data/sample_1_baseline_happy.wav",
+      "f0": {
+        "mean_hz": 275.7542439003177,
+        "std_hz": 42.93400471380385,
+        "range_hz": 181.9467956304275,
+        "voiced_rate": 0.7959183673469388
+      },
+      "energy": {
+        "mean": 0.1348542422056198,
+        "std": 0.0818704292178154,
+        "dynamic_range": 0.2723119258880615,
+        "mean_db": -12.043119430541992
+      },
+      "speech_rate": {
+        "syllables_per_second": 5.716463414634146,
+        "total_duration": 1.04,
+        "speaking_duration": 0.8746666666666667,
+        "silence_ratio": 0.15897435897435896
+      },
+      "pauses": {
+        "count": 0,
+        "total_duration": 0,
+        "avg_duration": 0.0,
+        "positions": []
+      }
+    }
+  },
+  "improvements": {
+    "f0_range": -14.018146714431126,
+    "f0_std": -15.900607162406343,
+    "energy_range": -22.255833384203967,
+    "speech_rate_diff": -0.6488958470665773,
+    "pause_count_diff": 2
+  },
+  "summary": {
+    "f0_range_improvement_pct": -14.018146714431126,
+    "f0_std_improvement_pct": -15.900607162406343,
+    "energy_range_improvement_pct": -22.255833384203967,
+    "speech_rate_change": -0.6488958470665773,
+    "pause_count_change": 2
+  }
+}

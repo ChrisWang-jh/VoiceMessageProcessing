@@ -1,0 +1,15 @@
+{
+  "index": 3,
+  "prompt": "台词是'你回来了'，情感是难过",
+  "original_line": "你回来了",
+  "emotion": "sad",
+  "speaker": "Vivian",
+  "llm_text": "你回来了……我等了这么久，可你还是走了。",
+  "llm_instruct": "语气低沉，带着哽咽，语速缓慢，重音落在'回来了'和'等了这么久'，在'走了'处稍作停顿，仿佛压抑着无法言说的痛",
+  "llm_original_line": "你回来了",
+  "llm_scene": "门被轻轻推开，熟悉的身影出现在客厅，却已不是从前的模样",
+  "baseline_text": "你回来了",
+  "baseline_instruct": "以难过的情感朗读",
+  "llm_audio": "outputs/ablation_data/sample_3_llm_sad.wav",
+  "baseline_audio": "outputs/ablation_data/sample_3_baseline_sad.wav"
+}

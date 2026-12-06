@@ -1,0 +1,91 @@
+{
+  "prompt": "台词是'这件事我知道了'，情感是难过",
+  "llm_version": {
+    "audio_path": "outputs/ablation_data/sample_9_llm_sad.wav",
+    "metrics": {
+      "audio_path": "outputs/ablation_data/sample_9_llm_sad.wav",
+      "f0": {
+        "mean_hz": 190.3990243115164,
+        "std_hz": 40.30682599244679,
+        "range_hz": 164.80204396561686,
+        "voiced_rate": 0.6426592797783933
+      },
+      "energy": {
+        "mean": 0.05085824057459831,
+        "std": 0.049859967082738876,
+        "dynamic_range": 0.236719012260437,
+        "mean_db": -25.923187255859375
+      },
+      "speech_rate": {
+        "syllables_per_second": 5.756578947368421,
+        "total_duration": 7.68,
+        "speaking_duration": 4.864,
+        "silence_ratio": 0.36666666666666664
+      },
+      "pauses": {
+        "count": 2,
+        "total_duration": 2.3466666666666667,
+        "avg_duration": 1.1733333333333333,
+        "positions": [
+          [
+            1.5786666666666667,
+            2.965333333333333
+          ],
+          [
+            4.992,
+            5.952
+          ]
+        ]
+      }
+    }
+  },
+  "baseline_version": {
+    "audio_path": "outputs/ablation_data/sample_9_baseline_sad.wav",
+    "metrics": {
+      "audio_path": "outputs/ablation_data/sample_9_baseline_sad.wav",
+      "f0": {
+        "mean_hz": 343.67135944937814,
+        "std_hz": 29.8393869791207,
+        "range_hz": 145.1815239938207,
+        "voiced_rate": 0.6320754716981132
+      },
+      "energy": {
+        "mean": 0.09937434643507004,
+        "std": 0.07839234918355942,
+        "dynamic_range": 0.2986566722393036,
+        "mean_db": -14.343451499938965
+      },
+      "speech_rate": {
+        "syllables_per_second": 5.450581395348837,
+        "total_duration": 2.24,
+        "speaking_duration": 1.8346666666666667,
+        "silence_ratio": 0.18095238095238103
+      },
+      "pauses": {
+        "count": 1,
+        "total_duration": 0.1279999999999999,
+        "avg_duration": 0.1279999999999999,
+        "positions": [
+          [
+            1.9626666666666666,
+            2.0906666666666665
+          ]
+        ]
+      }
+    }
+  },
+  "improvements": {
+    "f0_range": 13.514474360722739,
+    "f0_std": 35.07926845098296,
+    "energy_range": -20.73868034745753,
+    "speech_rate_diff": 0.30599755201958434,
+    "pause_count_diff": 1
+  },
+  "summary": {
+    "f0_range_improvement_pct": 13.514474360722739,
+    "f0_std_improvement_pct": 35.07926845098296,
+    "energy_range_improvement_pct": -20.73868034745753,
+    "speech_rate_change": 0.30599755201958434,
+    "pause_count_change": 1
+  }
+}

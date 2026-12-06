@@ -1,0 +1,15 @@
+{
+  "index": 7,
+  "prompt": "台词是'这件事我知道了'，情感是欣喜",
+  "original_line": "这件事我知道了",
+  "emotion": "happy",
+  "speaker": "Vivian",
+  "llm_text": "这件事我知道了，真的太惊喜了，我终于等到了这一天。",
+  "llm_instruct": "语气轻快明亮，语速稍快，重音落在'知道'和'惊喜'上，结尾微微上扬，带笑意停顿",
+  "llm_original_line": "这件事我知道了",
+  "llm_scene": "在久违的重逢中，她终于确认了多年未见的亲人身份",
+  "baseline_text": "这件事我知道了",
+  "baseline_instruct": "以欣喜的情感朗读",
+  "llm_audio": "outputs/ablation_data/sample_7_llm_happy.wav",
+  "baseline_audio": "outputs/ablation_data/sample_7_baseline_happy.wav"
+}

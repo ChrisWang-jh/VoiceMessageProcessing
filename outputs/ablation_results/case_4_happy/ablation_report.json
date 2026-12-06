@@ -1,0 +1,90 @@
+{
+  "prompt": "台词是'我们明天再谈吧'，情感是欣喜",
+  "llm_version": {
+    "audio_path": "outputs/ablation_data/sample_4_llm_happy.wav",
+    "metrics": {
+      "audio_path": "outputs/ablation_data/sample_4_llm_happy.wav",
+      "f0": {
+        "mean_hz": 274.0325723639632,
+        "std_hz": 49.582047104551,
+        "range_hz": 209.1097807708095,
+        "voiced_rate": 0.6474358974358975
+      },
+      "energy": {
+        "mean": 0.10119743645191193,
+        "std": 0.07671067118644714,
+        "dynamic_range": 0.2845575213432312,
+        "mean_db": -17.94639778137207
+      },
+      "speech_rate": {
+        "syllables_per_second": 4.70796943231441,
+        "total_duration": 6.64,
+        "speaking_duration": 4.8853333333333335,
+        "silence_ratio": 0.2642570281124497
+      },
+      "pauses": {
+        "count": 3,
+        "total_duration": 1.642666666666667,
+        "avg_duration": 0.5475555555555557,
+        "positions": [
+          [
+            1.7493333333333334,
+            2.432
+          ],
+          [
+            3.7546666666666666,
+            4.416
+          ],
+          [
+            5.141333333333334,
+            5.44
+          ]
+        ]
+      }
+    }
+  },
+  "baseline_version": {
+    "audio_path": "outputs/ablation_data/sample_4_baseline_happy.wav",
+    "metrics": {
+      "audio_path": "outputs/ablation_data/sample_4_baseline_happy.wav",
+      "f0": {
+        "mean_hz": 300.69895220207394,
+        "std_hz": 48.33348480693565,
+        "range_hz": 166.01906251904973,
+        "voiced_rate": 0.6944444444444444
+      },
+      "energy": {
+        "mean": 0.08431446552276611,
+        "std": 0.06582043319940567,
+        "dynamic_range": 0.22646808624267578,
+        "mean_db": -14.616962432861328
+      },
+      "speech_rate": {
+        "syllables_per_second": 8.59375,
+        "total_duration": 1.52,
+        "speaking_duration": 1.28,
+        "silence_ratio": 0.15789473684210525
+      },
+      "pauses": {
+        "count": 0,
+        "total_duration": 0,
+        "avg_duration": 0.0,
+        "positions": []
+      }
+    }
+  },
+  "improvements": {
+    "f0_range": 25.955283289991186,
+    "f0_std": 2.5832241907869746,
+    "energy_range": 25.650050549640564,
+    "speech_rate_diff": -3.8857805676855897,
+    "pause_count_diff": 3
+  },
+  "summary": {
+    "f0_range_improvement_pct": 25.955283289991186,
+    "f0_std_improvement_pct": 2.5832241907869746,
+    "energy_range_improvement_pct": 25.650050549640564,
+    "speech_rate_change": -3.8857805676855897,
+    "pause_count_change": 3
+  }
+}

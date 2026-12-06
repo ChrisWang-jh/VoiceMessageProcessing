@@ -1,0 +1,15 @@
+{
+  "index": 8,
+  "prompt": "台词是'这件事我知道了'，情感是愤怒",
+  "original_line": "这件事我知道了",
+  "emotion": "angry",
+  "speaker": "Vivian",
+  "llm_text": "这件事我知道了，你们根本不知道我有多愤怒！我早就看穿你们的把戏了！",
+  "llm_instruct": "语气尖锐、语速加快，重音落在'愤怒'和'把戏'上，每个句子末尾有短暂停顿，表现出压抑的爆发感",
+  "llm_original_line": "这件事我知道了",
+  "llm_scene": "在办公室里，主角发现同事偷偷泄露了公司机密，当场质问对方",
+  "baseline_text": "这件事我知道了",
+  "baseline_instruct": "以愤怒的情感朗读",
+  "llm_audio": "outputs/ablation_data/sample_8_llm_angry.wav",
+  "baseline_audio": "outputs/ablation_data/sample_8_baseline_angry.wav"
+}

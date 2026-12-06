@@ -1,0 +1,15 @@
+{
+  "index": 2,
+  "prompt": "台词是'你回来了'，情感是愤怒",
+  "original_line": "你回来了",
+  "emotion": "angry",
+  "speaker": "Vivian",
+  "llm_text": "你回来了？怎么又在这儿？我早就说过别来打扰我！",
+  "llm_instruct": "语气尖锐，语速加快，重音落在‘回来了’和‘打扰我’上，停顿在‘我早就说过’后，表现出压抑的怒火",
+  "llm_original_line": "你回来了",
+  "llm_scene": "深夜的客厅里，门被猛地推开，他看到她站在门口，脸色铁青，满眼都是责备与不满",
+  "baseline_text": "你回来了",
+  "baseline_instruct": "以愤怒的情感朗读",
+  "llm_audio": "outputs/ablation_data/sample_2_llm_angry.wav",
+  "baseline_audio": "outputs/ablation_data/sample_2_baseline_angry.wav"
+}

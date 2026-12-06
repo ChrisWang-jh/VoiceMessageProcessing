@@ -10,7 +10,6 @@ __pycache__/
 
 # 模型权重与生成产物
 /models/
-/outputs/
 /checkpoints/
 *.safetensors
 *.bin

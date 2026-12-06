@@ -1,0 +1,15 @@
+{
+  "index": 9,
+  "prompt": "台词是'这件事我知道了'，情感是难过",
+  "original_line": "这件事我知道了",
+  "emotion": "sad",
+  "speaker": "Vivian",
+  "llm_text": "这件事我知道了，原来你早就离开了，我怎么一直没察觉。",
+  "llm_instruct": "语气低沉缓慢，带着压抑的哽咽，语速放慢，重音落在'知道'和'离开'上，末尾微微停顿，仿佛在吞咽泪水",
+  "llm_original_line": "这件事我知道了",
+  "llm_scene": "深夜独自坐在窗边，看着手中褪色的信件，雨滴敲打着玻璃",
+  "baseline_text": "这件事我知道了",
+  "baseline_instruct": "以难过的情感朗读",
+  "llm_audio": "outputs/ablation_data/sample_9_llm_sad.wav",
+  "baseline_audio": "outputs/ablation_data/sample_9_baseline_sad.wav"
+}

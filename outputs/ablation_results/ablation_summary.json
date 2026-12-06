@@ -1,0 +1,906 @@
+{
+  "n_cases": 9,
+  "average_improvements": {
+    "f0_range_avg_pct": 47.46627504404782,
+    "f0_std_avg_pct": 48.148022775778685,
+    "energy_range_avg_pct": 7.703393170744288,
+    "speech_rate_avg_change": 0.5837027914788795,
+    "pause_count_avg_change": 2.2222222222222223
+  },
+  "summary_statistics": {
+    "f0_range_improvement": {
+      "mean": 47.46627504404782,
+      "std": 52.7069383276259,
+      "min": -14.018146714431126,
+      "max": 162.4061218049279,
+      "n": 9
+    },
+    "f0_std_improvement": {
+      "mean": 48.148022775778685,
+      "std": 63.91484543661398,
+      "min": -15.900607162406343,
+      "max": 165.03305036138073,
+      "n": 9
+    },
+    "energy_range_improvement": {
+      "mean": 7.703393170744288,
+      "std": 26.843664293029438,
+      "min": -22.255833384203967,
+      "max": 61.675292616846555,
+      "n": 9
+    }
+  },
+  "statistical_tests": {
+    "f0_range_ttest": {
+      "n": 9,
+      "llm_mean": 184.17411262210192,
+      "baseline_mean": 135.2626201987963,
+      "mean_diff": 48.911492423305646,
+      "t_statistic": 3.403485555143359,
+      "p_value": 0.009312358336027901,
+      "significant": true,
+      "mean_diff_std": 43.11300133128853
+    },
+    "f0_std_ttest": {
+      "n": 9,
+      "llm_mean": 48.29579027471085,
+      "baseline_mean": 35.9621663169684,
+      "mean_diff": 12.333623957742454,
+      "t_statistic": 2.408526592602615,
+      "p_value": 0.04260604238893722,
+      "significant": true,
+      "mean_diff_std": 15.362451046573172
+    },
+    "energy_range_ttest": {
+      "n": 9,
+      "llm_mean": 0.2667997380097707,
+      "baseline_mean": 0.25515993270609116,
+      "mean_diff": 0.011639805303679572,
+      "t_statistic": 0.5911642134892492,
+      "p_value": 0.5707316498642159,
+      "significant": false,
+      "mean_diff_std": 0.059068893404309146
+    },
+    "speech_rate_ttest": {
+      "n": 9,
+      "llm_mean": 6.989697939918547,
+      "baseline_mean": 6.4059951484396676,
+      "mean_diff": 0.5837027914788795,
+      "t_statistic": 0.6483005040694182,
+      "p_value": 0.5349515144429386,
+      "significant": false,
+      "mean_diff_std": 2.701075139452822
+    },
+    "pause_count_ttest": {
+      "n": 9,
+      "llm_mean": 2.4444444444444446,
+      "baseline_mean": 0.2222222222222222,
+      "mean_diff": 2.2222222222222223,
+      "t_statistic": 6.099942813304187,
+      "p_value": 0.0002894892113446112,
+      "significant": true,
+      "mean_diff_std": 1.092906420717
+    }
+  },
+  "effect_sizes": {
+    "f0_range_cohens_d": 1.1344951850477865,
+    "f0_std_cohens_d": 0.802842197534205,
+    "energy_range_cohens_d": 0.19705473782974975,
+    "speech_rate_cohens_d": 0.2161001680231394,
+    "pause_count_cohens_d": 2.033314271101396
+  },
+  "consistency": {
+    "f0_range_positive_cases": 8,
+    "f0_range_n_cases": 9,
+    "f0_std_positive_cases": 7,
+    "f0_std_n_cases": 9,
+    "energy_range_positive_cases": 6,
+    "energy_range_n_cases": 9,
+    "speech_rate_positive_cases": 5,
+    "speech_rate_n_cases": 9,
+    "pause_count_positive_cases": 9,
+    "pause_count_n_cases": 9
+  },
+  "per_case_results": [
+    {
+      "prompt": "台词是'你回来了'，情感是欣喜",
+      "llm_version": {
+        "audio_path": "outputs/ablation_data/sample_1_llm_happy.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_1_llm_happy.wav",
+          "f0": {
+            "mean_hz": 232.04324958521883,
+            "std_hz": 36.10723712616681,
+            "range_hz": 156.44122673656653,
+            "voiced_rate": 0.7653061224489796
+          },
+          "energy": {
+            "mean": 0.10250440239906311,
+            "std": 0.07365863770246506,
+            "dynamic_range": 0.21170641481876373,
+            "mean_db": -17.866397857666016
+          },
+          "speech_rate": {
+            "syllables_per_second": 5.067567567567568,
+            "total_duration": 4.16,
+            "speaking_duration": 3.157333333333333,
+            "silence_ratio": 0.24102564102564117
+          },
+          "pauses": {
+            "count": 2,
+            "total_duration": 0.8959999999999998,
+            "avg_duration": 0.4479999999999999,
+            "positions": [
+              [
+                0.896,
+                1.4506666666666668
+              ],
+              [
+                2.474666666666667,
+                2.816
+              ]
+            ]
+          }
+        }
+      },
+      "baseline_version": {
+        "audio_path": "outputs/ablation_data/sample_1_baseline_happy.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_1_baseline_happy.wav",
+          "f0": {
+            "mean_hz": 275.7542439003177,
+            "std_hz": 42.93400471380385,
+            "range_hz": 181.9467956304275,
+            "voiced_rate": 0.7959183673469388
+          },
+          "energy": {
+            "mean": 0.1348542422056198,
+            "std": 0.0818704292178154,
+            "dynamic_range": 0.2723119258880615,
+            "mean_db": -12.043119430541992
+          },
+          "speech_rate": {
+            "syllables_per_second": 5.716463414634146,
+            "total_duration": 1.04,
+            "speaking_duration": 0.8746666666666667,
+            "silence_ratio": 0.15897435897435896
+          },
+          "pauses": {
+            "count": 0,
+            "total_duration": 0,
+            "avg_duration": 0.0,
+            "positions": []
+          }
+        }
+      },
+      "improvements": {
+        "f0_range": -14.018146714431126,
+        "f0_std": -15.900607162406343,
+        "energy_range": -22.255833384203967,
+        "speech_rate_diff": -0.6488958470665773,
+        "pause_count_diff": 2
+      },
+      "summary": {
+        "f0_range_improvement_pct": -14.018146714431126,
+        "f0_std_improvement_pct": -15.900607162406343,
+        "energy_range_improvement_pct": -22.255833384203967,
+        "speech_rate_change": -0.6488958470665773,
+        "pause_count_change": 2
+      }
+    },
+    {
+      "prompt": "台词是'你回来了'，情感是愤怒",
+      "llm_version": {
+        "audio_path": "outputs/ablation_data/sample_2_llm_angry.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_2_llm_angry.wav",
+          "f0": {
+            "mean_hz": 294.1318884555163,
+            "std_hz": 51.34053331804322,
+            "range_hz": 189.94918597044824,
+            "voiced_rate": 0.6376146788990825
+          },
+          "energy": {
+            "mean": 0.10094532370567322,
+            "std": 0.07942017912864685,
+            "dynamic_range": 0.31689587235450745,
+            "mean_db": -21.782390594482422
+          },
+          "speech_rate": {
+            "syllables_per_second": 8.254716981132075,
+            "total_duration": 4.64,
+            "speaking_duration": 3.3920000000000003,
+            "silence_ratio": 0.2689655172413792
+          },
+          "pauses": {
+            "count": 2,
+            "total_duration": 1.0666666666666664,
+            "avg_duration": 0.5333333333333332,
+            "positions": [
+              [
+                0.7466666666666667,
+                1.344
+              ],
+              [
+                2.2613333333333334,
+                2.7306666666666666
+              ]
+            ]
+          }
+        }
+      },
+      "baseline_version": {
+        "audio_path": "outputs/ablation_data/sample_2_baseline_angry.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_2_baseline_angry.wav",
+          "f0": {
+            "mean_hz": 211.72336252144353,
+            "std_hz": 47.11112146611038,
+            "range_hz": 140.78555445110615,
+            "voiced_rate": 0.7169811320754716
+          },
+          "energy": {
+            "mean": 0.10555509477853775,
+            "std": 0.09058564156293869,
+            "dynamic_range": 0.31682369112968445,
+            "mean_db": -16.554628372192383
+          },
+          "speech_rate": {
+            "syllables_per_second": 9.114583333333334,
+            "total_duration": 1.12,
+            "speaking_duration": 0.768,
+            "silence_ratio": 0.31428571428571433
+          },
+          "pauses": {
+            "count": 1,
+            "total_duration": 0.14933333333333335,
+            "avg_duration": 0.14933333333333335,
+            "positions": [
+              [
+                0.17066666666666666,
+                0.32
+              ]
+            ]
+          }
+        }
+      },
+      "improvements": {
+        "f0_range": 34.92093443948252,
+        "f0_std": 8.9775229935888,
+        "energy_range": 0.0227827018675929,
+        "speech_rate_diff": -0.8598663522012586,
+        "pause_count_diff": 1
+      },
+      "summary": {
+        "f0_range_improvement_pct": 34.92093443948252,
+        "f0_std_improvement_pct": 8.9775229935888,
+        "energy_range_improvement_pct": 0.0227827018675929,
+        "speech_rate_change": -0.8598663522012586,
+        "pause_count_change": 1
+      }
+    },
+    {
+      "prompt": "台词是'你回来了'，情感是难过",
+      "llm_version": {
+        "audio_path": "outputs/ablation_data/sample_3_llm_sad.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_3_llm_sad.wav",
+          "f0": {
+            "mean_hz": 249.11964960167074,
+            "std_hz": 55.014456892425066,
+            "range_hz": 192.18174746827225,
+            "voiced_rate": 0.6328125
+          },
+          "energy": {
+            "mean": 0.058340415358543396,
+            "std": 0.07216516137123108,
+            "dynamic_range": 0.2925514578819275,
+            "mean_db": -29.346525192260742
+          },
+          "speech_rate": {
+            "syllables_per_second": 9.527439024390244,
+            "total_duration": 5.44,
+            "speaking_duration": 2.624,
+            "silence_ratio": 0.5176470588235295
+          },
+          "pauses": {
+            "count": 3,
+            "total_duration": 2.602666666666667,
+            "avg_duration": 0.8675555555555556,
+            "positions": [
+              [
+                0.896,
+                2.3253333333333335
+              ],
+              [
+                3.2853333333333334,
+                4.352
+              ],
+              [
+                5.1626666666666665,
+                5.269333333333333
+              ]
+            ]
+          }
+        }
+      },
+      "baseline_version": {
+        "audio_path": "outputs/ablation_data/sample_3_baseline_sad.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_3_baseline_sad.wav",
+          "f0": {
+            "mean_hz": 230.73967477175395,
+            "std_hz": 23.412990857016077,
+            "range_hz": 73.23828595244379,
+            "voiced_rate": 0.6226415094339622
+          },
+          "energy": {
+            "mean": 0.07453707605600357,
+            "std": 0.048749618232250214,
+            "dynamic_range": 0.1809496283531189,
+            "mean_db": -12.737687110900879
+          },
+          "speech_rate": {
+            "syllables_per_second": 4.166666666666667,
+            "total_duration": 1.12,
+            "speaking_duration": 0.96,
+            "silence_ratio": 0.14285714285714296
+          },
+          "pauses": {
+            "count": 0,
+            "total_duration": 0,
+            "avg_duration": 0.0,
+            "positions": []
+          }
+        }
+      },
+      "improvements": {
+        "f0_range": 162.4061218049279,
+        "f0_std": 134.9740615313079,
+        "energy_range": 61.675292616846555,
+        "speech_rate_diff": 5.360772357723577,
+        "pause_count_diff": 3
+      },
+      "summary": {
+        "f0_range_improvement_pct": 162.4061218049279,
+        "f0_std_improvement_pct": 134.9740615313079,
+        "energy_range_improvement_pct": 61.675292616846555,
+        "speech_rate_change": 5.360772357723577,
+        "pause_count_change": 3
+      }
+    },
+    {
+      "prompt": "台词是'我们明天再谈吧'，情感是欣喜",
+      "llm_version": {
+        "audio_path": "outputs/ablation_data/sample_4_llm_happy.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_4_llm_happy.wav",
+          "f0": {
+            "mean_hz": 274.0325723639632,
+            "std_hz": 49.582047104551,
+            "range_hz": 209.1097807708095,
+            "voiced_rate": 0.6474358974358975
+          },
+          "energy": {
+            "mean": 0.10119743645191193,
+            "std": 0.07671067118644714,
+            "dynamic_range": 0.2845575213432312,
+            "mean_db": -17.94639778137207
+          },
+          "speech_rate": {
+            "syllables_per_second": 4.70796943231441,
+            "total_duration": 6.64,
+            "speaking_duration": 4.8853333333333335,
+            "silence_ratio": 0.2642570281124497
+          },
+          "pauses": {
+            "count": 3,
+            "total_duration": 1.642666666666667,
+            "avg_duration": 0.5475555555555557,
+            "positions": [
+              [
+                1.7493333333333334,
+                2.432
+              ],
+              [
+                3.7546666666666666,
+                4.416
+              ],
+              [
+                5.141333333333334,
+                5.44
+              ]
+            ]
+          }
+        }
+      },
+      "baseline_version": {
+        "audio_path": "outputs/ablation_data/sample_4_baseline_happy.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_4_baseline_happy.wav",
+          "f0": {
+            "mean_hz": 300.69895220207394,
+            "std_hz": 48.33348480693565,
+            "range_hz": 166.01906251904973,
+            "voiced_rate": 0.6944444444444444
+          },
+          "energy": {
+            "mean": 0.08431446552276611,
+            "std": 0.06582043319940567,
+            "dynamic_range": 0.22646808624267578,
+            "mean_db": -14.616962432861328
+          },
+          "speech_rate": {
+            "syllables_per_second": 8.59375,
+            "total_duration": 1.52,
+            "speaking_duration": 1.28,
+            "silence_ratio": 0.15789473684210525
+          },
+          "pauses": {
+            "count": 0,
+            "total_duration": 0,
+            "avg_duration": 0.0,
+            "positions": []
+          }
+        }
+      },
+      "improvements": {
+        "f0_range": 25.955283289991186,
+        "f0_std": 2.5832241907869746,
+        "energy_range": 25.650050549640564,
+        "speech_rate_diff": -3.8857805676855897,
+        "pause_count_diff": 3
+      },
+      "summary": {
+        "f0_range_improvement_pct": 25.955283289991186,
+        "f0_std_improvement_pct": 2.5832241907869746,
+        "energy_range_improvement_pct": 25.650050549640564,
+        "speech_rate_change": -3.8857805676855897,
+        "pause_count_change": 3
+      }
+    },
+    {
+      "prompt": "台词是'我们明天再谈吧'，情感是愤怒",
+      "llm_version": {
+        "audio_path": "outputs/ablation_data/sample_5_llm_angry.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_5_llm_angry.wav",
+          "f0": {
+            "mean_hz": 273.9894965105737,
+            "std_hz": 45.49653632396457,
+            "range_hz": 171.06427690343816,
+            "voiced_rate": 0.536144578313253
+          },
+          "energy": {
+            "mean": 0.08339208364486694,
+            "std": 0.0611952506005764,
+            "dynamic_range": 0.2836519479751587,
+            "mean_db": -16.510744094848633
+          },
+          "speech_rate": {
+            "syllables_per_second": 8.553832116788323,
+            "total_duration": 3.52,
+            "speaking_duration": 2.9226666666666663,
+            "silence_ratio": 0.16969696969696982
+          },
+          "pauses": {
+            "count": 1,
+            "total_duration": 0.42666666666666675,
+            "avg_duration": 0.42666666666666675,
+            "positions": [
+              [
+                1.1093333333333333,
+                1.536
+              ]
+            ]
+          }
+        }
+      },
+      "baseline_version": {
+        "audio_path": "outputs/ablation_data/sample_5_baseline_angry.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_5_baseline_angry.wav",
+          "f0": {
+            "mean_hz": 273.1137565578262,
+            "std_hz": 45.92224075958038,
+            "range_hz": 158.88714243656096,
+            "voiced_rate": 0.6885245901639344
+          },
+          "energy": {
+            "mean": 0.1257147490978241,
+            "std": 0.07021937519311905,
+            "dynamic_range": 0.2710322141647339,
+            "mean_db": -11.709831237792969
+          },
+          "speech_rate": {
+            "syllables_per_second": 6.818181818181818,
+            "total_duration": 1.28,
+            "speaking_duration": 1.1733333333333333,
+            "silence_ratio": 0.08333333333333334
+          },
+          "pauses": {
+            "count": 0,
+            "total_duration": 0,
+            "avg_duration": 0.0,
+            "positions": []
+          }
+        }
+      },
+      "improvements": {
+        "f0_range": 7.6640149753458,
+        "f0_std": -0.9270114421776939,
+        "energy_range": 4.656157677691317,
+        "speech_rate_diff": 1.7356502986065045,
+        "pause_count_diff": 1
+      },
+      "summary": {
+        "f0_range_improvement_pct": 7.6640149753458,
+        "f0_std_improvement_pct": -0.9270114421776939,
+        "energy_range_improvement_pct": 4.656157677691317,
+        "speech_rate_change": 1.7356502986065045,
+        "pause_count_change": 1
+      }
+    },
+    {
+      "prompt": "台词是'我们明天再谈吧'，情感是难过",
+      "llm_version": {
+        "audio_path": "outputs/ablation_data/sample_6_llm_sad.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_6_llm_sad.wav",
+          "f0": {
+            "mean_hz": 306.5650866359452,
+            "std_hz": 59.63941707181066,
+            "range_hz": 182.84494654671008,
+            "voiced_rate": 0.3381294964028777
+          },
+          "energy": {
+            "mean": 0.053050439804792404,
+            "std": 0.07210523635149002,
+            "dynamic_range": 0.31428244709968567,
+            "mean_db": -32.03712463378906
+          },
+          "speech_rate": {
+            "syllables_per_second": 7.8125,
+            "total_duration": 8.88,
+            "speaking_duration": 4.096,
+            "silence_ratio": 0.5387387387387388
+          },
+          "pauses": {
+            "count": 4,
+            "total_duration": 4.288,
+            "avg_duration": 1.072,
+            "positions": [
+              [
+                0.5546666666666666,
+                1.7066666666666668
+              ],
+              [
+                2.432,
+                2.56
+              ],
+              [
+                2.6666666666666665,
+                4.245333333333333
+              ],
+              [
+                5.696,
+                7.125333333333334
+              ]
+            ]
+          }
+        }
+      },
+      "baseline_version": {
+        "audio_path": "outputs/ablation_data/sample_6_baseline_sad.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_6_baseline_sad.wav",
+          "f0": {
+            "mean_hz": 212.28908215718963,
+            "std_hz": 22.50263329051225,
+            "range_hz": 118.48564539933955,
+            "voiced_rate": 0.7448979591836735
+          },
+          "energy": {
+            "mean": 0.11286941170692444,
+            "std": 0.0727468878030777,
+            "dynamic_range": 0.24942831695079803,
+            "mean_db": -10.722500801086426
+          },
+          "speech_rate": {
+            "syllables_per_second": 4.261363636363636,
+            "total_duration": 2.08,
+            "speaking_duration": 1.8773333333333335,
+            "silence_ratio": 0.09743589743589738
+          },
+          "pauses": {
+            "count": 0,
+            "total_duration": 0,
+            "avg_duration": 0.0,
+            "positions": []
+          }
+        }
+      },
+      "improvements": {
+        "f0_range": 54.318225965072905,
+        "f0_std": 165.03305036138073,
+        "energy_range": 26.00100539171209,
+        "speech_rate_diff": 3.551136363636364,
+        "pause_count_diff": 4
+      },
+      "summary": {
+        "f0_range_improvement_pct": 54.318225965072905,
+        "f0_std_improvement_pct": 165.03305036138073,
+        "energy_range_improvement_pct": 26.00100539171209,
+        "speech_rate_change": 3.551136363636364,
+        "pause_count_change": 4
+      }
+    },
+    {
+      "prompt": "台词是'这件事我知道了'，情感是欣喜",
+      "llm_version": {
+        "audio_path": "outputs/ablation_data/sample_7_llm_happy.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_7_llm_happy.wav",
+          "f0": {
+            "mean_hz": 287.91347367084273,
+            "std_hz": 38.86775683850939,
+            "range_hz": 183.2684081790916,
+            "voiced_rate": 0.5850622406639004
+          },
+          "energy": {
+            "mean": 0.08510980755090714,
+            "std": 0.06275063753128052,
+            "dynamic_range": 0.23720981180667877,
+            "mean_db": -16.360883712768555
+          },
+          "speech_rate": {
+            "syllables_per_second": 6.103515625,
+            "total_duration": 5.12,
+            "speaking_duration": 4.096,
+            "silence_ratio": 0.2
+          },
+          "pauses": {
+            "count": 3,
+            "total_duration": 0.8746666666666665,
+            "avg_duration": 0.2915555555555555,
+            "positions": [
+              [
+                0.2986666666666667,
+                0.49066666666666664
+              ],
+              [
+                1.7493333333333334,
+                2.026666666666667
+              ],
+              [
+                3.2213333333333334,
+                3.6266666666666665
+              ]
+            ]
+          }
+        }
+      },
+      "baseline_version": {
+        "audio_path": "outputs/ablation_data/sample_7_baseline_happy.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_7_baseline_happy.wav",
+          "f0": {
+            "mean_hz": 265.1231528537978,
+            "std_hz": 30.448346037142134,
+            "range_hz": 96.49190291963254,
+            "voiced_rate": 0.6226415094339622
+          },
+          "energy": {
+            "mean": 0.12037291377782822,
+            "std": 0.0695972889661789,
+            "dynamic_range": 0.2719743847846985,
+            "mean_db": -12.046329498291016
+          },
+          "speech_rate": {
+            "syllables_per_second": 6.8359375,
+            "total_duration": 1.12,
+            "speaking_duration": 1.024,
+            "silence_ratio": 0.08571428571428578
+          },
+          "pauses": {
+            "count": 0,
+            "total_duration": 0,
+            "avg_duration": 0.0,
+            "positions": []
+          }
+        }
+      },
+      "improvements": {
+        "f0_range": 89.93138463900003,
+        "f0_std": 27.651454415889702,
+        "energy_range": -12.782249763352699,
+        "speech_rate_diff": -0.732421875,
+        "pause_count_diff": 3
+      },
+      "summary": {
+        "f0_range_improvement_pct": 89.93138463900003,
+        "f0_std_improvement_pct": 27.651454415889702,
+        "energy_range_improvement_pct": -12.782249763352699,
+        "speech_rate_change": -0.732421875,
+        "pause_count_change": 3
+      }
+    },
+    {
+      "prompt": "台词是'这件事我知道了'，情感是愤怒",
+      "llm_version": {
+        "audio_path": "outputs/ablation_data/sample_8_llm_angry.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_8_llm_angry.wav",
+          "f0": {
+            "mean_hz": 284.7536670244946,
+            "std_hz": 58.30730180448017,
+            "range_hz": 207.90539705796405,
+            "voiced_rate": 0.43346007604562736
+          },
+          "energy": {
+            "mean": 0.08187618851661682,
+            "std": 0.06163215637207031,
+            "dynamic_range": 0.2236231565475464,
+            "mean_db": -18.318845748901367
+          },
+          "speech_rate": {
+            "syllables_per_second": 7.123161764705882,
+            "total_duration": 5.6,
+            "speaking_duration": 4.352,
+            "silence_ratio": 0.22285714285714275
+          },
+          "pauses": {
+            "count": 2,
+            "total_duration": 1.0666666666666664,
+            "avg_duration": 0.5333333333333332,
+            "positions": [
+              [
+                1.0453333333333332,
+                1.6
+              ],
+              [
+                3.4133333333333336,
+                3.925333333333333
+              ]
+            ]
+          }
+        }
+      },
+      "baseline_version": {
+        "audio_path": "outputs/ablation_data/sample_8_baseline_angry.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_8_baseline_angry.wav",
+          "f0": {
+            "mean_hz": 312.7199534931247,
+            "std_hz": 33.15528794249416,
+            "range_hz": 136.32766848678557,
+            "voiced_rate": 0.578125
+          },
+          "energy": {
+            "mean": 0.07977001368999481,
+            "std": 0.053970493376255035,
+            "dynamic_range": 0.2087944746017456,
+            "mean_db": -13.024894714355469
+          },
+          "speech_rate": {
+            "syllables_per_second": 6.696428571428571,
+            "total_duration": 1.36,
+            "speaking_duration": 1.1946666666666668,
+            "silence_ratio": 0.12156862745098038
+          },
+          "pauses": {
+            "count": 0,
+            "total_duration": 0,
+            "avg_duration": 0.0,
+            "positions": []
+          }
+        }
+      },
+      "improvements": {
+        "f0_range": 52.504182636318454,
+        "f0_std": 75.86124164265512,
+        "energy_range": 7.102013093954675,
+        "speech_rate_diff": 0.4267331932773111,
+        "pause_count_diff": 2
+      },
+      "summary": {
+        "f0_range_improvement_pct": 52.504182636318454,
+        "f0_std_improvement_pct": 75.86124164265512,
+        "energy_range_improvement_pct": 7.102013093954675,
+        "speech_rate_change": 0.4267331932773111,
+        "pause_count_change": 2
+      }
+    },
+    {
+      "prompt": "台词是'这件事我知道了'，情感是难过",
+      "llm_version": {
+        "audio_path": "outputs/ablation_data/sample_9_llm_sad.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_9_llm_sad.wav",
+          "f0": {
+            "mean_hz": 190.3990243115164,
+            "std_hz": 40.30682599244679,
+            "range_hz": 164.80204396561686,
+            "voiced_rate": 0.6426592797783933
+          },
+          "energy": {
+            "mean": 0.05085824057459831,
+            "std": 0.049859967082738876,
+            "dynamic_range": 0.236719012260437,
+            "mean_db": -25.923187255859375
+          },
+          "speech_rate": {
+            "syllables_per_second": 5.756578947368421,
+            "total_duration": 7.68,
+            "speaking_duration": 4.864,
+            "silence_ratio": 0.36666666666666664
+          },
+          "pauses": {
+            "count": 2,
+            "total_duration": 2.3466666666666667,
+            "avg_duration": 1.1733333333333333,
+            "positions": [
+              [
+                1.5786666666666667,
+                2.965333333333333
+              ],
+              [
+                4.992,
+                5.952
+              ]
+            ]
+          }
+        }
+      },
+      "baseline_version": {
+        "audio_path": "outputs/ablation_data/sample_9_baseline_sad.wav",
+        "metrics": {
+          "audio_path": "outputs/ablation_data/sample_9_baseline_sad.wav",
+          "f0": {
+            "mean_hz": 343.67135944937814,
+            "std_hz": 29.8393869791207,
+            "range_hz": 145.1815239938207,
+            "voiced_rate": 0.6320754716981132
+          },
+          "energy": {
+            "mean": 0.09937434643507004,
+            "std": 0.07839234918355942,
+            "dynamic_range": 0.2986566722393036,
+            "mean_db": -14.343451499938965
+          },
+          "speech_rate": {
+            "syllables_per_second": 5.450581395348837,
+            "total_duration": 2.24,
+            "speaking_duration": 1.8346666666666667,
+            "silence_ratio": 0.18095238095238103
+          },
+          "pauses": {
+            "count": 1,
+            "total_duration": 0.1279999999999999,
+            "avg_duration": 0.1279999999999999,
+            "positions": [
+              [
+                1.9626666666666666,
+                2.0906666666666665
+              ]
+            ]
+          }
+        }
+      },
+      "improvements": {
+        "f0_range": 13.514474360722739,
+        "f0_std": 35.07926845098296,
+        "energy_range": -20.73868034745753,
+        "speech_rate_diff": 0.30599755201958434,
+        "pause_count_diff": 1
+      },
+      "summary": {
+        "f0_range_improvement_pct": 13.514474360722739,
+        "f0_std_improvement_pct": 35.07926845098296,
+        "energy_range_improvement_pct": -20.73868034745753,
+        "speech_rate_change": 0.30599755201958434,
+        "pause_count_change": 1
+      }
+    }
+  ]
+}
